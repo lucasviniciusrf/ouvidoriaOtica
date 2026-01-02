@@ -1,0 +1,29 @@
+.lapis {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.lapis img {
+  transition: transform 0.2s ease;
+}
+
+.lapis img:hover {
+  transform: scale(1.15);
+}
+
+.trash {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.trash img {
+  transition: transform 0.2s ease;
+}
+
+.trash img:hover {
+  transform: scale(1.15);
+}
